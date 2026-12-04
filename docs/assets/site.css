@@ -344,13 +344,7 @@ section[id] { scroll-margin-block-start: 1rem; }
   color: #e1e5d9;
 }
 
-.contact-action {
-  display: grid;
-  justify-items: start;
-  gap: .5rem;
-}
-
-.contact-action small { color: #e1e5d9; }
+.contact .button { justify-self: start; }
 .contact .button:focus-visible { outline-color: var(--paper); }
 
 .site-footer { padding-block: 1rem; }
