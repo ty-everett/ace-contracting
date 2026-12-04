@@ -1,6 +1,6 @@
 # Ace Contracting
 
-Mobile-first static site for stump grinding and gravel work in Oregon’s Rogue Valley.
+Mobile-first static site for stump grinding and gravel work across Southern Oregon.
 
 - Preview: [ty-everett.github.io/ace-contracting](https://ty-everett.github.io/ace-contracting/)
 - Source: `docs/` on `main`. GitHub Pages publishes that directory after a push.
